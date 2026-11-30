@@ -1,0 +1,136 @@
+:root {}
+
+* {
+    font-size: 1rem;
+    box-sizing: border-box;
+    border: 0;
+    padding: 0;
+    margin: 0;
+}
+
+.white{
+    color: #fff;
+}
+
+.fm{
+    font-size: 32px;
+}
+
+.border{
+    border: 1px solid #0f0;
+}
+
+body {
+    background-color: #000;
+}
+
+input[type="time"], select {
+    width: 100%;
+    font-size: 32px;
+    color: #00f;
+}
+
+.container {
+    width: 100vw;
+    height: 99vh;
+    max-width: 640px;
+    margin: 0 auto;
+    background-color: #ccc;
+}
+
+label {
+    font-weight: bolder;
+}
+
+.btn {
+    border: 1px solid #000;
+    border-radius: 10px;
+    background-color: #fff;
+    color: #000;
+    font-weight: bolder;
+    padding: 10px;
+    margin-top: 25px;
+    min-width: 100px;
+    min-height: 32px;
+}
+
+.menu{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    background-color:#000;
+    max-height: 50px;
+}
+
+.card {
+    position: relative;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #000;
+    border-radius: 5px;
+    max-width: 320px;
+    margin: 0 auto 10px auto;
+    box-shadow: #aaa 5px 5px;
+    padding: 50px 10px 5px 10px;
+}
+
+.card-session{
+    min-width: 50%;
+    display:flex;
+    justify-content: space-between;
+}
+
+.card-campo{
+    width:50%;
+}
+
+.mini-card {
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #000;
+    border-radius: 5px;
+    width: 100%;
+    margin: 0 auto 10px auto;
+    box-shadow: #aaa 5px 5px;
+    padding: 10px;
+    color: #00f;
+}
+
+.mini-card span{
+    font-weight: bolder;
+    color: #000;
+    min-width: 100%;
+}
+
+.titulo {
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    width: 100%;
+    font-size: 32px;
+    font-weight: bolder;
+    text-align: center;
+    background-color: #000;
+    color: #fff;
+}
+
+.campo {
+    margin: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5px 2.5px;
+}
+
+.btn-calc {
+    background-color: #06f;
+    color: #fff;
+}
+
+#result {
+    font-weight: border;
+    max-height: 220px;
+    overflow-y: auto;
+}

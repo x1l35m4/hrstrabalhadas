@@ -7,6 +7,8 @@
       --cinza-c: #ddd;
       --vermelho-c: #f60;
       --verde-c: #0f5;
+
+      --size-container:320px;
 }
 * {
     font-size: 1rem;
@@ -44,9 +46,10 @@ input[type="time"], select {
 }
 
 .container {
+    position: relative;
     width: 100vw;
     height: 99vh;
-    max-width: 640px;
+    max-width: var(--size-container);
     margin: 0 auto;
     background-color: #ccc;
     padding: 5px;
@@ -163,7 +166,7 @@ label {
 }
 
 .menu-bar {
-    position: fixed;
+    position: absolute;
     left:0px;
     top: 0px;
      z-index: 1000;
@@ -173,6 +176,7 @@ label {
     position: fixed;
     height: 50px;
     width: 100%;
+    max-width: var(--size-container);
     background-color: var(--azul);
     padding: 5px;
 }

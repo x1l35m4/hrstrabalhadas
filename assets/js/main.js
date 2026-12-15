@@ -9,9 +9,16 @@ const inputSaida = document.querySelector("#inputSaida");
 
 const inputQuantDias = document.querySelector("#inputQuantDias");
 
+const cardResult = document.querySelector("#cardResult");
+
 const btnEnv = document.querySelector("#btnEnv");
 
+const btnOpenMenu = document.querySelector("#btnOpenMenu");
+const menu = document.querySelector("#menu");
+
+/*
 const inputMenu = document.querySelector("#inputMenu");
+*/
 
 const resultHtml = document.querySelector("#result");
 
@@ -27,10 +34,11 @@ btnEnv.addEventListener("click", (evt) => {
   calculaCargaHoraria();
 })
 
+/*
 inputMenu.addEventListener("change", (evt) => {
   currentTool = evt.target.value
   if (currentTool) console.log(currentTool);
-})
+})*/
 
 function converteTempoParaDecimal(time) {
   return (60 * time.h + time.m) / 60;
@@ -89,6 +97,8 @@ function rolarParaBaixo(div) {
 }
 
 function adicionaResult(result, resultSem) {
+  
+  
   const html = `
   <div class="mini-card">
    
@@ -133,7 +143,38 @@ function adicionaResult(result, resultSem) {
   </div>
   `;
   
-  resultHtml.innerHTML += html;
-  rolarParaBaixo(resultHtml)
+  //cardResult.classList.remove("hide");
+  //cardResult.classList.add("show");
+  
+  cardResult.style.opacity = "0%";
+  cardResult.style.width = "0px"
+  cardResult.style.height = "0px"
+  cardResult.classList.add("put");
+  cardResult.classList.remove("retract");
+  resultHtml.innerHTML = html;
+  
+  setTimeout(() => {
+    cardResult.classList.remove("hide");
+  }, 100)
   
 }
+
+cardResult.querySelector("#btnCloseResult").addEventListener("click", (evt) => {
+  cardResult.style.opacity = "100%";
+  cardResult.style.width = "auto";
+  cardResult.style.height = "auto"
+  cardResult.classList.remove("put");
+  cardResult.classList.add("retract");
+  console.log(cardResult);
+  
+  setTimeout(() => {
+    cardResult.classList.add("hide");
+  }, 900)
+  
+})
+
+btnOpenMenu.addEventListener("click",(evt)=>{
+  //evt.preventDefault();
+  menu.classList.toggle("hide");
+  console.log(evt.currentTarget)
+})

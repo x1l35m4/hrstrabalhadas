@@ -5,80 +5,88 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=Edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>HTML</title>
-
-  <!-- HTML -->
-
-
-  <!-- Custom Styles -->
+  <!--Calculadora de Horas Trabalhadas-->
+  <title>CalcHrsTrabalhadas</title>
+  
   <link rel="stylesheet" href="assets/lib/fontawesome/css/all.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
-  <div class="container menu">
-     <select name="inputMenu" id="inputMenu">
-            <option value="home">Home</option>
-            <option value="horasTrabalhadas">Horas Trabalhadas</option>
-          </select>
+  <div class="menu-bar">
+    <div class="menu-bar-logo">
+      CalcHrsTrabalhadas
+    </div>
+    <div id="btnOpenMenu" class="btn menu-btnopen">
+      <i class=" fa-solid fa-bars"></i>
+    </div>
+    <div name="menu" id="menu" class="menu hide">
+      <div class="menu-item">Home</div>
+      <div class="menu-item">Horas Trabalhadas</div>
+    </div>
   </div>
-  <div class="container">
-    <div style="background-color:#000; color: #fff; margin-bottom: 10px;
+  <div id="calcHrsTrab" class="container">
+    <div style="color: #000; margin-bottom: 10px;
     margin-top:50px;
-    width: 100%;">
-      <marquee class="center">
-        <i class="fa-solid fa-shuttle-space fa-flip-horizontal white fm"></i>
-        <span id="calendario" style="font-size: 32px"></span>
-        <i class="fa-solid fa-fire fa-rotate-90 white fm"</i>
-      </marquee>
+    width: 100%;
+    font-size: 24px;">
+      <!--marquee class="center"-->
+      <!--i class="fa-solid fa-shuttle-space fa-flip-horizontal white fm"></i-->
+      <h5 id="calendario"></h5>
+      
+      <!--i class="fa-solid fa-fire fa-rotate-90 white fm" </i-->
+      <!--/marquee-->
     </div>
     
     <div class="card">
-      <div class="titulo">Formulário</div>
+      <div class="titulo">
+        <div class="titulo-text">
+          Formulário
+        </div>
+      </div>
       <form>
-
+        
         <div class="campo">
           <label for="inputEntrada">
             Entrada:
           </label>
           <input type="time" name="inputEntrada" id="inputEntrada" value="06:30" />
         </div>
-
+        
         <div class="campo">
           <label for="inputSaidaAlmoco">
             Entrada Almoço:
           </label>
           <input type="time" name="inputSaidaAlmoco" id="inputSaidaAlmoco" value="11:00" />
         </div>
-
+        
         <div class="campo">
           <label for="inputVoltaAlmoco">
             Saida Almoço:
           </label>
           <input type="time" name="inputVoltaAlmoco" id="inputVoltaAlmoco" value="12:00" />
         </div>
-
+        
         <div class="campo">
           <label for="inputSaida">
             Saida:
           </label>
           <input type="time" name="inputSaida" id="inputSaida" value="16:18" />
         </div>
-
+        
         <div class="campo">
           <label for="comAlmoco">
             Quantidade de dias ou escala?
           </label>
           <select name="inputQuantDias" id="inputQuantDias">
-            <option value="0">0x7🫪</option>
+            <option value="0">0x7</option>
             <option value="1">1x6</option>
             <option value="2">2x5</option>
             <option value="3">3x4</option>
             <option value="4">4x3</option>
-            <option value="5" selected>5x2😍</option>
-            <option value="6">6x1🫩</option>
-            <option value="7">7x0🐮</option>
+            <option value="5" selected>5x2</option>
+            <option value="6">6x1</option>
+            <option value="7">7x0</option>
           </select>
         </div>
         <div class="campo">
@@ -86,17 +94,30 @@
         </div>
       </form>
     </div>
-    <div class="card resultados">
+    <div id="cardResult" class="card card-resultado hide">
       <div class="titulo">
-        Resultados:
+        <p class="titulo-text">Resultado</p>
+        <button class="btn btn-close" id="btnCloseResult">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
       </div>
       <div class="result" id="result">
       </div>
     </div>
+    <div>
+      Area Div de Teste <br />
+      Uma Div de Teste <br />
+      Uma Div de Teste <br />
+      Uma Div de Teste <br />
+      Uma Div de Teste <br />
+      Uma Div de Teste <br />
+      Uma Div de Teste <br />
+      Uma Div de Teste <br />
+    </div>
   </div>
-
-<script type="text/javascript" src="assets/lib/fontawesome/js/solid.js">
-</script>
+  
+  <script type="text/javascript" src="assets/lib/fontawesome/js/solid.js">
+  </script>
   <script type="module" src="/assets/js/main.js"></script>
 </body>
 
